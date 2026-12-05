@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack Lord P. Villalon — Portfolio &amp; Resume</title>
+  <meta
+    name="description"
+    content="Online portfolio and resume of Jack Lord P. Villalon — Computer Science student at BISU Balilihan, software & frontend developer, and SK Official (Kagawad) from Alburquerque, Bohol."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header no-print" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Jack Lord P. Villalon Home">
+        <img class="brand-mark" src="assets/header-portrait.png" alt="" width="38" height="38" />
+        <span class="brand-text">
+          <strong>Jack Lord</strong>
+          <small>@lordnolalliv</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#github">GitHub</a>
+        <a href="#experience">Experience</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <span class="theme-icon-dark" aria-hidden="true">☀</span>
+          <span class="theme-icon-light" aria-hidden="true">☾</span>
+        </button>
+        <button type="button" class="btn btn-sm btn-outline" id="print-resume-btn">
+          Print CV
+        </button>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Seeking CS Internship &bull; Alburquerque, Bohol
+          </div>
+
+          <h1 class="hero-title">
+            Jack Lord P. <span class="accent-gradient">Villalon</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science Student &bull; Frontend &amp; Software Developer &bull; Public Official (SK Kagawad)
+          </p>
+
+          <p class="hero-description">
+            BS Computer Science student at Bohol Island State University (Class of 2027) building practical web systems, civic monitoring dashboards, and campus apps. Combining software development, UI/UX, IT support, and community leadership.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#resume" class="btn btn-outline">View R&eacute;sum&eacute;</a>
+            <a
+              href="https://github.com/lordnolalliv"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              GitHub @lordnolalliv ↗
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Quick highlights">
+            <li>
+              <span class="highlight-value">BSCS '27</span>
+              <span class="highlight-label">BISU Balilihan Campus</span>
+            </li>
+            <li>
+              <span class="highlight-value" id="hero-repo-count">9</span>
+              <span class="highlight-label">Public GitHub Repos</span>
+            </li>
+            <li>
+              <span class="highlight-value">4</span>
+              <span class="highlight-label">Live Vercel Apps</span>
+            </li>
+            <li>
+              <span class="highlight-value">2023–2026</span>
+              <span class="highlight-label">SK Official (Kagawad)</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Developer profile summary">
+          <div class="profile-card-top">
+            <img
+              src="assets/avatar.png"
+              onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/256347225?v=4';"
+              alt="Jack Lord P. Villalon"
+              class="profile-avatar"
+              width="96"
+              height="96"
+            />
+            <div>
+              <h2>Jack Lord P. Villalon</h2>
+              <p class="mono muted">@lordnolalliv</p>
+              <span class="badge badge-cyan">Available for Internship</span>
+            </div>
+          </div>
+
+          <p class="profile-bio" id="gh-bio-card">
+            Aspiring Game Dev Ops | Networking Basics | IT Support | Front End Dev | Public Official
+          </p>
+
+          <div class="profile-meta">
+            <div>
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Toril, Alburquerque, Bohol</span>
+            </div>
+            <div>
+              <span class="meta-label">Email</span>
+              <a href="mailto:lordvillalon@gmail.com" class="meta-value link-inline">
+                lordvillalon@gmail.com
+              </a>
+            </div>
+            <div>
+              <span class="meta-label">Phone</span>
+              <a href="tel:09471821589" class="meta-value link-inline">09471821589</a>
+            </div>
+          </div>
+
+          <div class="stack-pills" aria-label="Core technologies">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>Python</span>
+            <span>TypeScript</span>
+            <span>MySQL / SQL</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              Software projects from my Computer Science coursework.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="featured-projects-grid">
+          <article class="project-card"><h3>BorrowBox</h3><p>An app that lets students borrow items from each other on campus.</p></article>
+          <article class="project-card"><h3>Bohol Vehicle Rental System</h3><p>An online rental system for cars, motorcycles, and other vehicles.</p></article>
+          <article class="project-card"><h3>Smart Thesis Kiosk</h3><p>A mobile app for checking thesis titles against existing research.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Showcase Section -->
+    <section class="section section-alt" id="github">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Open Source &amp; Repositories</p>
+            <h2 class="section-title">GitHub Repositories</h2>
+            <p class="section-desc">
+              Public repositories from <a href="https://github.com/lordnolalliv" target="_blank" rel="noopener noreferrer" class="link-inline">github.com/lordnolalliv</a>.
+            </p>
+          </div>
+          <div class="gh-sync-controls no-print">
+            <span class="sync-status" id="gh-sync-status" role="status">Loading repositories&hellip;</span>
+            <button type="button" class="btn btn-sm btn-outline" id="gh-refresh-btn">
+              Refresh GitHub
+            </button>
+          </div>
+        </div>
+
+        <!-- Repo Search and Language Filters -->
+        <div class="repo-toolbar no-print" hidden>
+          <div class="search-box">
+            <label for="repo-search" class="sr-only">Search GitHub repositories</label>
+            <input
+              type="search"
+              id="repo-search"
+              placeholder="Search repositories by name, language, or description&hellip;"
+              autocomplete="off"
+            />
+          </div>
+          <div class="filter-bar" id="repo-lang-filters" role="group" aria-label="Filter repositories by language">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="repos-grid" id="github-repos-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Skills Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Background &amp; Credentials</p>
+            <h2 class="section-title">Experience, Education &amp; Skills</h2>
+            <p class="section-desc">
+              Blending public service leadership in Alburquerque, Bohol with Computer Science training and continuous technical workshops.
+            </p>
+          </div>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Work Experience -->
+          <div class="panel">
+            <h3 class="panel-title">Work &amp; Public Service</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-badge">2023 – 2026 (Present)</span>
+                <h4>SK Official (Kagawad)</h4>
+                <p class="timeline-org">Barangay Toril, Alburquerque, Bohol</p>
+                <p class="timeline-desc">
+                  Serving as an elected Sangguniang Kabataan official, coordinating youth programs, community initiatives, and local governance support.
+                </p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-badge">2024 – 2025</span>
+                <h4>Special Program for Employment of Students (SPES)</h4>
+                <p class="timeline-org">DOLE &amp; LGU Alburquerque, Bohol</p>
+                <p class="timeline-desc">
+                  Supported municipal government operations and administrative workflows under the Department of Labor and Employment student program.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="panel">
+            <h3 class="panel-title">Education</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-badge">Expected Graduation: 2027</span>
+                <h4>Bachelor of Science in Computer Science</h4>
+                <p class="timeline-org">Bohol Island State University &mdash; Magsija, Balilihan, Bohol</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-badge">2022 – 2023</span>
+                <h4>Senior High School</h4>
+                <p class="timeline-org">San Roque National High School &mdash; East Poblacion, Alburquerque, Bohol</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-badge">2017 – 2021</span>
+                <h4>Junior High School</h4>
+                <p class="timeline-org">University of Bohol Junior High School &mdash; Maria Clara St., Tagbilaran City</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-badge">2011 – 2017</span>
+                <h4>Elementary</h4>
+                <p class="timeline-org">Toril Elementary School &mdash; Toril, Alburquerque, Bohol</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills & Seminars -->
+        <div class="skills-seminars-grid">
+          <div class="panel">
+            <h3 class="panel-title">Technical &amp; Soft Skills</h3>
+            <div class="skill-groups">
+              <div>
+                <h4 class="skill-group-label">Core Resume Skills</h4>
+                <div class="tag-cloud">
+                  <span class="tag tag-accent">HTML</span>
+                  <span class="tag tag-accent">CSS</span>
+                  <span class="tag tag-accent">JavaScript</span>
+                  <span class="tag tag-accent">MySQL / SQL</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="skill-group-label">Additional GitHub Stack &amp; Focus</h4>
+                <div class="tag-cloud">
+                  <span class="tag">PHP</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">UI / UX</span>
+                  <span class="tag">Networking Basics</span>
+                  <span class="tag">IT Support</span>
+                  <span class="tag">Git &amp; GitHub</span>
+                  <span class="tag">Vercel Deployment</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="skill-group-label">Interpersonal &amp; Work Ethic</h4>
+                <div class="tag-cloud">
+                  <span class="tag tag-soft">Time Management</span>
+                  <span class="tag tag-soft">Adaptability</span>
+                  <span class="tag tag-soft">Communication</span>
+                  <span class="tag tag-soft">Teamwork</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Seminars Attended</h3>
+            <ul class="seminar-list">
+              <li>
+                <span class="seminar-year">2026</span>
+                <div>
+                  <h4>&ldquo;AI-Assisted Development: Power, Responsibility, and Real-World Impact&rdquo;</h4>
+                  <p class="muted">Bohol Island State University &mdash; Balilihan Campus</p>
+                </div>
+              </li>
+              <li>
+                <span class="seminar-year">2025</span>
+                <div>
+                  <h4>Seminar on Cybersecurity Awareness</h4>
+                  <p class="muted">Bohol Island State University &mdash; Balilihan Campus</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive & Printable Resume Section -->
+    <section class="section section-alt" id="resume">
+      <div class="container">
+        <div class="section-head no-print">
+          <div>
+            <p class="section-eyebrow">Curriculum Vitae</p>
+            <h2 class="section-title">R&eacute;sum&eacute;</h2>
+            <p class="section-desc">
+              Download the original PDF or print the web version below.
+            </p>
+          </div>
+          <div class="resume-actions">
+            <a class="btn btn-outline" href="assets/Resume_Villalon_Final.pdf" download>Download R&eacute;sum&eacute; PDF</a>
+            <button type="button" class="btn btn-primary" id="print-resume-btn-2">
+              Print / Save PDF
+            </button>
+            <button type="button" class="btn btn-outline" id="toggle-personal-btn" aria-expanded="false">
+              Show Personal Info
+            </button>
+          </div>
+        </div>
+
+        <article class="resume-sheet" aria-label="Resume of Jack Lord P. Villalon">
+          <header class="resume-header">
+            <div class="resume-identity">
+              <h2>JACK LORD P. VILLALON</h2>
+              <ul class="resume-contact-list">
+                <li>Purok 4, Toril, Alburquerque, Bohol</li>
+                <li>09471821589</li>
+                <li><a href="mailto:lordvillalon@gmail.com">lordvillalon@gmail.com</a></li>
+                <li><a href="https://github.com/lordnolalliv" target="_blank" rel="noopener noreferrer">https://github.com/lordnolalliv</a></li>
+              </ul>
+            </div>
+            <img
+              src="assets/avatar.png"
+              onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/256347225?v=4';"
+              alt="Jack Lord P. Villalon ID Photo"
+              class="resume-photo"
+              width="104"
+              height="104"
+            />
+          </header>
+
+          <section class="resume-block">
+            <h3>OBJECTIVE</h3>
+            <p>
+              Seeking a Computer Science internship to apply my skills in software development, UI/UX, and problem solving, with experience in projects like BorrowBox App, Smart Thesis Kiosk.
+            </p>
+          </section>
+
+          <section class="resume-block resume-personal" id="resume-personal-info" hidden>
+            <h3>PERSONAL INFORMATION</h3>
+            <div class="resume-two-col">
+              <div><strong>Date of Birth:</strong> February 4, 2005</div>
+              <div><strong>Gender:</strong> Male</div>
+              <div><strong>Age:</strong> 21 years old</div>
+              <div><strong>Civil Status:</strong> Single</div>
+              <div><strong>Religion:</strong> Roman Catholic</div>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>EDUCATION</h3>
+            <div class="resume-two-col resume-edu-grid">
+              <div>
+                <h4>TERTIARY</h4>
+                <p><strong>Bachelor of Science in Computer Science</strong></p>
+                <p>Bohol Island State University</p>
+                <p>Magsija, Balilihan, Bohol</p>
+                <p>Expected Graduation (2027)</p>
+              </div>
+              <div>
+                <h4>SECONDARY</h4>
+                <p><strong>University of Bohol Junior High School</strong></p>
+                <p>Maria Clara St., Tagbilaran City (2017–2021)</p>
+                <p class="mt-sm"><strong>San Roque National High School</strong></p>
+                <p>East Poblacion, Alburquerque, Bohol (2022–2023)</p>
+              </div>
+              <div>
+                <h4>ELEMENTARY</h4>
+                <p><strong>Toril Elementary School</strong></p>
+                <p>Toril, Alburquerque, Bohol (2011–2017)</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>ACADEMIC BACKGROUND</h3>
+            <ul class="resume-bullets">
+              <li>Developed <strong>BorrowBox</strong>, an app that lets students borrow items from each other on campus.</li>
+              <li>Developed <strong>Bohol Vehicle Rental System</strong>, an online-based rental system for cars, motorcycles, and other transport vehicles.</li>
+              <li>Currently developing <strong>Smart Thesis Kiosk</strong>, a mobile app that determines thesis titles used for researching plagiarism titles.</li>
+            </ul>
+          </section>
+
+          <section class="resume-block">
+            <h3>WORK EXPERIENCE</h3>
+            <div class="resume-two-col">
+              <div>
+                <p><strong>SK OFFICIAL (KAGAWAD)</strong></p>
+                <p>Toril, Alburquerque, Bohol</p>
+                <p>Present (2023–2026)</p>
+              </div>
+              <div>
+                <p><strong>Special Program for Employment of Students (SPES)</strong></p>
+                <p>DOLE, LGU Alburquerque</p>
+                <p>2024–2025</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>SKILLS</h3>
+            <div class="resume-two-col">
+              <ul class="resume-bullets">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>MySQL, SQL</li>
+              </ul>
+              <ul class="resume-bullets">
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>SEMINARS ATTENDED</h3>
+            <ul class="resume-bullets">
+              <li>Seminar on Cybersecurity Awareness &ndash; BISU Balilihan Campus (2025)</li>
+              <li>Seminar on &ldquo;AI-Assisted Development: Power, Responsibility, and Real-World Impact&rdquo; &ndash; BISU Balilihan Campus (2026)</li>
+            </ul>
+          </section>
+
+          <p class="resume-certification">
+            I hereby certify that the above information is true and correct to the best of my knowledge and belief.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section no-print" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Open for Internships &amp; Collaborations</h2>
+          <p class="section-desc">
+            Looking for a motivated Computer Science intern or frontend/software collaborator in Bohol or remote? Reach out directly via email, phone, or GitHub.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="meta-label">Email</span>
+              <div class="contact-row">
+                <a href="mailto:lordvillalon@gmail.com" class="link-inline">lordvillalon@gmail.com</a>
+                <button type="button" class="btn btn-xs btn-outline" id="copy-email-btn">Copy</button>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="meta-label">Phone</span>
+              <div class="contact-row">
+                <a href="tel:09471821589" class="link-inline">09471821589</a>
+                <button type="button" class="btn btn-xs btn-outline" id="copy-phone-btn">Copy</button>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="meta-label">GitHub</span>
+              <a
+                href="https://github.com/lordnolalliv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-inline"
+              >
+                github.com/lordnolalliv ↗
+              </a>
+            </div>
+            <div class="contact-card">
+              <span class="meta-label">Address</span>
+              <span>Purok 4, Toril, Alburquerque, Bohol</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form panel" id="contact-form">
+          <h3 class="panel-title">Send a Quick Message</h3>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="e.g. Hiring Manager / Team Lead" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-subject">Subject</label>
+            <input type="text" id="sender-subject" name="subject" placeholder="Internship Opportunity / Project Inquiry" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Open in Email Client</button>
+            <span class="form-feedback" id="form-feedback" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Jack Lord P. Villalon. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/lordnolalliv" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:lordvillalon@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
